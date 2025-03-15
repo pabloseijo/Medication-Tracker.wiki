@@ -21,6 +21,7 @@ Para modificar la información personal, sigue estos pasos:
    - **Condiciones médicas** como diabetes o hipertensión  
 3. Una vez realizados los cambios, presiona el botón **Guardar cambios** para actualizar la información.  
 
+
 Estos datos se utilizan dentro de la aplicación para ofrecer un mejor seguimiento de la medicación y permitir a los profesionales sanitarios visualizar información relevante sobre sus pacientes.  
 
 ## Búsqueda de Medicamentos
