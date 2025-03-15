@@ -59,23 +59,24 @@ patients | array | Lista de pacientes asignados (si es médico)
 <h2>Consultas Útiles en MongoDB</h2>
 
 <h3>Añadir un tratamiento para un usuario</h3>
-<pre><code class="language-python">
+
+```python
 async def add_treatment(collection: AsyncIOMotorCollection, treatment: Medication) -> Optional[str]:
     """Añade un tratamiento para el usuario asociado."""
     result = await collection.insert_one(treatment.model_dump())
     return str(result.inserted_id)
-</code></pre>
+```
 
 <h3>Eliminar un tratamiento de un usuario</h3>
-<pre><code class="language-python">
+```python
 async def delete_treatment(collection: AsyncIOMotorCollection, treatment: Medication) -> Optional[str]:
     """Elimina un tratamiento para el usuario asociado."""
     result = await collection.delete_one(treatment.model_dump())
     return str(result.deleted_id)
-</code></pre>
+```
 
 <h3>Obtener todos los tratamientos de un usuario</h3>
-<pre><code class="language-python">
+```python
 async def get_all_treatments(collection: AsyncIOMotorCollection, user_id: str) -> List[dict]:
     """Obtiene todos los tratamientos de un usuario."""
     treatments = []
@@ -83,10 +84,10 @@ async def get_all_treatments(collection: AsyncIOMotorCollection, user_id: str) -
         treatment["_id"] = str(treatment["_id"])
         treatments.append(treatment)
     return treatments
-</code></pre>
+```
 
 <h3>Obtener todas las medicaciones esporádicas de un usuario</h3>
-<pre><code class="language-python">
+```python
 async def get_all_sporadic_medications(collection: AsyncIOMotorCollection, user_id: str) -> List[dict]:
     """Obtiene todas las medicaciones esporádicas de un usuario."""
     medications = []
@@ -95,17 +96,18 @@ async def get_all_sporadic_medications(collection: AsyncIOMotorCollection, user_
         medication["user_id"] = str(medication["user_id"])
         medications.append(medication)
     return medications
-</code></pre>
+```
 
 <h3>Obtener todos los mensajes de un usuario</h3>
-<pre><code class="language-python">
+```python
 async def get_all_user_conversation(collection: AsyncIOMotorCollection, user_id: str) -> List[Dict[Literal["role", "content"], str]]:
     """Devuelve todos los mensajes de las conversaciones del usuario."""
     messages = []
     async for message in collection.find({"user_id": user_id}):
         messages.append({"role": message["author"], "content": message["text"]})
     return messages
-</code></pre>
+```
+
 <h2>Seguridad y Buenas Prácticas</h2>
 <ul>
 <li><strong>No almacenar contraseñas en texto plano</strong> (usar bcrypt).</li>
