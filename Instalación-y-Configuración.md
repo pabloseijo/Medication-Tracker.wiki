@@ -66,8 +66,8 @@ Si encuentras errores durante la instalación, revisa los siguientes puntos:
 - **Problemas con Docker:** Verifica que Docker y Docker Compose están instalados y en ejecución.
 - **Errores en el frontend:** Intenta borrar la caché de Expo con `npx expo start --clear`.
 
-Si el problema persiste, consulta la [[sección de Preguntas Frecuentes (FAQ)](https://github.com/tu-repo/wiki/faq)](https://github.com/tu-repo/wiki/faq) o abre un issue en el repositorio.
+Si algún problema persiste, consulta la [sección de Preguntas Frecuentes (FAQ)](https://github.com/pabloseijo/Medication-Tracker/wiki/faq) o abre un issue en el repositorio.
 
 ---
 
-Ahora tienes Medication Tracker listo para usarse. 🎯
+Ahora deberías tener Medication Tracker listo para usarse.
