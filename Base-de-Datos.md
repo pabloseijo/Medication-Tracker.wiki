@@ -55,6 +55,97 @@ hypertension | bool | Indica si el usuario tiene hipertensión
 isMedic | bool | Indica si el usuario es un profesional sanitario
 patients | array | Lista de pacientes asignados (si es médico)
 
+<h3>🔹 Medications (Medicamentos)</h3>
+<p>Almacena información sobre los medicamentos registrados por los usuarios, permitiendo gestionar tanto <strong>medicaciones esporádicas</strong> como <strong>tratamientos recurrentes</strong>.</p>
+
+<table>
+    <tr>
+        <th>Campo</th>
+        <th>Tipo</th>
+        <th>Descripción</th>
+    </tr>
+    <tr>
+        <td>_id</td>
+        <td>ObjectId</td>
+        <td>Identificador único del medicamento</td>
+    </tr>
+    <tr>
+        <td>user_id</td>
+        <td>ObjectId</td>
+        <td>Referencia al usuario que registra el medicamento</td>
+    </tr>
+    <tr>
+        <td>name</td>
+        <td>string</td>
+        <td>Nombre del medicamento</td>
+    </tr>
+    <tr>
+        <td>cantidad</td>
+        <td>int</td>
+        <td>Cantidad total de dosis disponibles</td>
+    </tr>
+    <tr>
+        <td>moments</td>
+        <td>array of bool</td>
+        <td>Lista de booleanos que indican en qué momentos del día se debe tomar el medicamento</td>
+    </tr>
+    <tr>
+        <td>inicio</td>
+        <td>datetime</td>
+        <td>Fecha de inicio del tratamiento</td>
+    </tr>
+    <tr>
+        <td>duration_days</td>
+        <td>int</td>
+        <td>Número de días que durará el tratamiento</td>
+    </tr>
+</table>
+
+<p><strong>Notas sobre la colección Medications:</strong></p>
+<ul>
+    <li>Los <strong>medicamentos esporádicos</strong> tienen un <code>duration_days</code> de <code>1</code>, mientras que los <strong>tratamientos recurrentes</strong> tienen valores mayores.</li>
+    <li>Se pueden registrar varias dosis al día usando la estructura de <code>moments</code>.</li>
+    <li>El <code>user_id</code> permite vincular cada medicamento con un usuario en específico.</li>
+</ul>
+
+<h3>🔹 Messages (Mensajes del Chat)</h3>
+<p>Almacena el historial de mensajes intercambiados entre el usuario y el <strong>asistente virtual</strong>, permitiendo la navegación y recuperación de conversaciones pasadas.</p>
+
+<table>
+    <tr>
+        <th>Campo</th>
+        <th>Tipo</th>
+        <th>Descripción</th>
+    </tr>
+    <tr>
+        <td>_id</td>
+        <td>ObjectId</td>
+        <td>Identificador único del mensaje</td>
+    </tr>
+    <tr>
+        <td>user_id</td>
+        <td>ObjectId</td>
+        <td>Identificador del usuario que envió o recibió el mensaje</td>
+    </tr>
+    <tr>
+        <td>text</td>
+        <td>string</td>
+        <td>Contenido del mensaje</td>
+    </tr>
+    <tr>
+        <td>author</td>
+        <td>string</td>
+        <td>Indica quién escribió el mensaje (<code>"user"</code> o <code>"assistant"</code>)</td>
+    </tr>
+</table>
+
+<p><strong>Notas sobre la colección Messages:</strong></p>
+<ul>
+    <li>Los <strong>mensajes son persistentes</strong>, permitiendo que el usuario recupere su historial de conversaciones.</li>
+    <li>Se pueden <strong>ordenar cronológicamente</strong> usando el <code>_id</code> o un campo de timestamp adicional.</li>
+    <li>El campo <code>author</code> diferencia entre mensajes escritos por el usuario (<code>"user"</code>) y por el asistente (<code>"assistant"</code>).</li>
+</ul>
+
 
 <h2>Consultas Útiles en MongoDB</h2>
 
