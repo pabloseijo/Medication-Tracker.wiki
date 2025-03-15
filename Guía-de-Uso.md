@@ -8,6 +8,21 @@ Esta guía proporciona instrucciones sobre cómo utilizar **Medication Tracker**
 2. **Registrarse**: Si es la primera vez que usas la aplicación, crea una cuenta ingresando tu nombre, correo electrónico y contraseña.
 3. **Iniciar Sesión**: Introduce tus credenciales para acceder a la aplicación.
 
+### Modificación de Información Personal  
+
+Los usuarios pueden actualizar sus datos personales en cualquier momento desde la sección **Perfil** de la aplicación. Esta funcionalidad permite a cada usuario mantener su información actualizada y asegurarse de que su perfil refleje con precisión su estado de salud y necesidades.  
+
+Para modificar la información personal, sigue estos pasos:  
+1. Accede a la pestaña **Perfil** desde la barra de navegación inferior.  
+2. Edita los campos disponibles, como:  
+   - **Nombre y Apellidos**  
+   - **Edad**  
+   - **Peso y Altura**  
+   - **Condiciones médicas** como diabetes o hipertensión  
+3. Una vez realizados los cambios, presiona el botón **Guardar cambios** para actualizar la información.  
+
+Estos datos se utilizan dentro de la aplicación para ofrecer un mejor seguimiento de la medicación y permitir a los profesionales sanitarios visualizar información relevante sobre sus pacientes.  
+
 ## Búsqueda de Medicamentos
 
 ### **Escaneo de Código QR o de Barras**
