@@ -68,6 +68,7 @@ async def add_treatment(collection: AsyncIOMotorCollection, treatment: Medicatio
 ```
 
 <h3>Eliminar un tratamiento de un usuario</h3>
+
 ```python
 async def delete_treatment(collection: AsyncIOMotorCollection, treatment: Medication) -> Optional[str]:
     """Elimina un tratamiento para el usuario asociado."""
@@ -76,6 +77,7 @@ async def delete_treatment(collection: AsyncIOMotorCollection, treatment: Medica
 ```
 
 <h3>Obtener todos los tratamientos de un usuario</h3>
+
 ```python
 async def get_all_treatments(collection: AsyncIOMotorCollection, user_id: str) -> List[dict]:
     """Obtiene todos los tratamientos de un usuario."""
@@ -87,6 +89,7 @@ async def get_all_treatments(collection: AsyncIOMotorCollection, user_id: str) -
 ```
 
 <h3>Obtener todas las medicaciones esporádicas de un usuario</h3>
+
 ```python
 async def get_all_sporadic_medications(collection: AsyncIOMotorCollection, user_id: str) -> List[dict]:
     """Obtiene todas las medicaciones esporádicas de un usuario."""
@@ -99,6 +102,7 @@ async def get_all_sporadic_medications(collection: AsyncIOMotorCollection, user_
 ```
 
 <h3>Obtener todos los mensajes de un usuario</h3>
+
 ```python
 async def get_all_user_conversation(collection: AsyncIOMotorCollection, user_id: str) -> List[Dict[Literal["role", "content"], str]]:
     """Devuelve todos los mensajes de las conversaciones del usuario."""
