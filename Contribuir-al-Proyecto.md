@@ -14,9 +14,11 @@
 
 <h3>1. Realizar un Fork del Repositorio</h3>
 <p>Primero, crea una copia del repositorio en tu cuenta de GitHub.</p>
-<pre><code>git clone https://github.com/pabloseijo/Medication-Tracker.git
+
+```git
+git clone https://github.com/pabloseijo/Medication-Tracker.git
 cd Medication-Tracker
-</code></pre>
+```
 
 <h3>2. Crear una Rama para tu Contribución</h3>
 <p>Antes de realizar cambios, crea una nueva rama con un nombre descriptivo:</p>
