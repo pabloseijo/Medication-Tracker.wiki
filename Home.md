@@ -10,7 +10,7 @@ Aquí puedes acceder rápidamente a cada sección de la documentación:
 2. [Guía de Uso](https://github.com/pabloseijo/Medication-Tracker/wiki/Guía-de-Uso)
 3. [Estructura del Proyecto](https://github.com/pabloseijo/Medication-Tracker/wiki/Estructura-del-Proyecto)
 4. [Base de Datos](https://github.com/pabloseijo/Medication-Tracker/wiki/basededatos)
-5. [API y Endpoints](https://github.com/pabloseijo/Medication-Tracker/wiki/api)
+5. [API y Endpoints](https://github.com/pabloseijo/Medication-Tracker/wiki/Api-y-Endpoints)
 6. [Modelos de lenguaje](https://github.com/pabloseijo/Medication-Tracker/wiki/api)
 7. [Contribuir al Proyecto](https://github.com/pabloseijo/Medication-Tracker/wiki/contribuir)
 8. [Roadmap y Mejoras Futuras](https://github.com/pabloseijo/Medication-Tracker/wiki/roadmap)
