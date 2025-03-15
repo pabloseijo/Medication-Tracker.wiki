@@ -6,14 +6,14 @@ Bienvenido a la **Wiki de Medication Tracker**. Aquí encontrarás toda la docum
 
 Aquí puedes acceder rápidamente a cada sección de la documentación:
 
-1. [[Instalación y Configuración](https://github.com/pabloseijo/Medication-Tracker/instalacion)]
-2. [[Guía de Uso](https://github.com/pabloseijo/Medication-Tracker/wiki/uso)]
-3. [[Estructura del Proyecto](https://github.com/pabloseijo/Medication-Tracker/wiki/estructura)]
-4. [[Base de Datos y Modelos](https://github.com/pabloseijo/Medication-Tracker/wiki/basededatos)]
-5. [[API y Endpoints](https://github.com/pabloseijo/Medication-Tracker/wiki/api)]
-6. [[Contribuir al Proyecto](https://github.com/pabloseijo/Medication-Tracker/wiki/contribuir)]
-7. [[Roadmap y Mejoras Futuras](https://github.com/pabloseijo/Medication-Tracker/wiki/roadmap)]
-8. [[Preguntas Frecuentes (FAQ)](https://github.com/pabloseijo/Medication-Tracker/wiki/faq)]
+1. [Instalación y Configuración](https://github.com/pabloseijo/Medication-Tracker/instalacion)
+2. [Guía de Uso](https://github.com/pabloseijo/Medication-Tracker/wiki/uso)
+3. [Estructura del Proyecto](https://github.com/pabloseijo/Medication-Tracker/wiki/estructura)
+4. [Base de Datos y Modelos](https://github.com/pabloseijo/Medication-Tracker/wiki/basededatos)
+5. [API y Endpoints](https://github.com/pabloseijo/Medication-Tracker/wiki/api)
+6. [Contribuir al Proyecto](https://github.com/pabloseijo/Medication-Tracker/wiki/contribuir)
+7. [Roadmap y Mejoras Futuras](https://github.com/pabloseijo/Medication-Tracker/wiki/roadmap)
+8. [Preguntas Frecuentes (FAQ)](https://github.com/pabloseijo/Medication-Tracker/wiki/faq)
 
 ## Características Principales
 
