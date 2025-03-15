@@ -11,7 +11,7 @@ Antes de comenzar, asegúrate de tener instalados los siguientes programas:
 
 ## Pasos para la Instalación
 
-### 1️⃣ Clonar el Repositorio
+### Clonar el Repositorio
 Abre una terminal y ejecuta el siguiente comando:
 
 ```sh
@@ -19,7 +19,7 @@ git clone https://github.com/pabloseijo/Medication-Tracker.git
 cd Medication-Tracker
 ```
 
-### 2️⃣ Configurar Variables de Entorno
+### Configurar Variables de Entorno
 Crea un archivo **`.env`** en la raíz del proyecto y añade lo siguiente:
 
 ```env
@@ -31,7 +31,7 @@ SECRET_KEY=your_secret_key
 
 > ⚠️ **Nota:** Nunca subas este archivo a un repositorio público.
 
-### 3️⃣ Iniciar los Servicios con Docker
+### Iniciar los Servicios con Docker
 Ejecuta el siguiente comando para construir y levantar los servicios:
 
 ```sh
@@ -44,7 +44,7 @@ Para detener los servicios, usa:
 docker-compose down
 ```
 
-### 4️⃣ Iniciar el Frontend
+### Iniciar el Frontend
 Dirígete a la carpeta del frontend e instala las dependencias necesarias:
 
 ```sh
@@ -53,7 +53,7 @@ npm install
 npx expo start --clear
 ```
 
-### 5️⃣ Acceder a la Aplicación
+### Acceder a la Aplicación
 Después de iniciar los servicios, accede a la aplicación en tu navegador:
 
 - **Frontend:** [http://localhost:8081/](http://localhost:8081)
